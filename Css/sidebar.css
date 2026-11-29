@@ -1,4 +1,6 @@
-
+* {
+  box-sizing: border-box;
+}
 .logo {
   width: 48px;
   height: 48px;
@@ -21,6 +23,7 @@
   background-color: #111219;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
   scrollbar-width: none;    
   -ms-overflow-style: none;  
 }
@@ -68,8 +71,14 @@
 .sidebar-blocos {
   flex: 1;
   overflow-y: auto;
+  overflow-x: hidden;
   padding: 16px;
   min-height: 0px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.sidebar-blocos::-webkit-scrollbar {
+  display: none;
 }
 
 .gambiarra-do-icone {
